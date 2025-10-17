@@ -13,5 +13,7 @@ class Warrior extends GameCharacter {
 
     public void displayDetails() {
         System.out.println("Warrior: " + name + " | Level: " + level + " | Strength: " + strength);
+        System.out.println("ibrahim osman Assignmrnt");
     }
+
 }
