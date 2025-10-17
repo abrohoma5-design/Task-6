@@ -6,6 +6,9 @@ public class GameSystem {
         character.performAction();
     }
 
+    public GameSystem() {
+    }
+
     public static void main(String[] args) {
         System.out.println("=== GAME CHARACTER SYSTEM DEMONSTRATION ===\n");
 
