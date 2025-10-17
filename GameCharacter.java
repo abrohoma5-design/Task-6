@@ -30,4 +30,8 @@ class GameCharacter {
     public int getLevel() {
         return level;
     }
+
+    public void setName(String name) {
+        this.name = name;
+    }
 }
