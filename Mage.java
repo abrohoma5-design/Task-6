@@ -1,5 +1,6 @@
 class Mage extends GameCharacter {
     private int mana;
+    private String name;
 
     public Mage(String name, int level, int mana) {
         super(name, level);
